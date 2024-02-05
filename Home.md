@@ -21,3 +21,12 @@
 |<p>Mockup</p><p></p>|![](https://github.com/LaraGomezN/Imagenes/blob/main/respuesta.png)|
 
 
+|**Criterio**|**Revisión**|
+| :- | :- |
+|Independiente |Puede desarrollarse sin depender de otras funcionalidades, centrándose únicamente en mostrar servicios adicionales de empresas.|
+|Negociable |Se puede discutir la presentación visual y textual de los servicios adicionales, como la inclusión de imágenes o enlaces a páginas detalladas.|
+|Valiosa |Aporta valor al brindar información crucial sobre servicios adicionales, influenciando las decisiones de los visitantes y potencialmente generando adquisiciones.|
+|Estimable  |Enfocada en la presentación básica de servicios, puede desarrollarse en una semana, manteniendo la estimación realista.|
+|Pequeña / small |Limitada a la visualización de servicios adicionales, con un alcance claro y definido.|
+|Testeable |Puede ser probada fácilmente con datos simulados para verificar la correcta presentación de la información sobre servicios adicionales.|
+
