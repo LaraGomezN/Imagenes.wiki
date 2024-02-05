@@ -23,10 +23,10 @@
 
 |**Criterio**|**Revisión**|
 | :- | :- |
-|Independiente |Puede desarrollarse sin depender de otras funcionalidades, centrándose únicamente en mostrar servicios adicionales de empresas.|
-|Negociable |Se puede discutir la presentación visual y textual de los servicios adicionales, como la inclusión de imágenes o enlaces a páginas detalladas.|
-|Valiosa |Aporta valor al brindar información crucial sobre servicios adicionales, influenciando las decisiones de los visitantes y potencialmente generando adquisiciones.|
-|Estimable  |Enfocada en la presentación básica de servicios, puede desarrollarse en una semana, manteniendo la estimación realista.|
-|Pequeña / small |Limitada a la visualización de servicios adicionales, con un alcance claro y definido.|
-|Testeable |Puede ser probada fácilmente con datos simulados para verificar la correcta presentación de la información sobre servicios adicionales.|
+|Independiente |Puede implementarse de manera independiente, centrada en la funcionalidad de replicar a comentarios sin depender de otras características.|
+|Negociable |La forma de replicar a comentarios puede ser discutida, incluyendo detalles como la extensión del mensaje de réplica, la inclusión de enlaces o archivos adjuntos, entre otros.|
+|Valiosa |Aporta valor al permitir que el líder de la empresa responda a comentarios, demostrando compromiso con la mejora del servicio y brindando transparencia.|
+|Estimable  |Enfocada en la funcionalidad específica de replicar comentarios, puede ser desarrollada en un marco de tiempo razonable, proporcionando resultados tangibles en un corto período.|
+|Pequeña / small |Limitada a la capacidad de replicar comentarios, con un objetivo claro y definido para mejorar la interacción con los clientes a través de respuestas efectivas.|
+|Testeable |Puede ser fácilmente probada mediante la simulación de comentarios y verificación de la correcta replicación, asegurando que la funcionalidad opere como se espera.|
 
